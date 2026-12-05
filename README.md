@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gauss963.github.io/Gauss963/"><img alt="Website" src="https://img.shields.io/badge/Website-gauss963.github.io-1f6feb?style=flat-square" /></a>
+  <a href="https://gauss.earth/"><img alt="Website" src="https://img.shields.io/badge/Website-gauss.earth-1f6feb?style=flat-square" /></a>
   <a href="https://orcid.org/0009-0001-5788-1860"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0001--5788--1860-a6ce39?style=flat-square" /></a>
   <a href="https://scholar.google.com/citations?user=3rDqveUAAAAJ&hl=en"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-Gauss%20Te--Chuan%20Chang-4285f4?style=flat-square" /></a>
   <a href="https://www.researchgate.net/profile/Gauss-Chang-2"><img alt="ResearchGate" src="https://img.shields.io/badge/ResearchGate-Gauss%20Chang-00ccbb?style=flat-square" /></a>
@@ -45,7 +45,7 @@ rupture physics, low-cost monitoring systems, and computational methods. My thes
 
 Conference abstracts presented at **JpGU 2025 / JpGU-AGU 2026**, **AGU Fall Meeting 2024**,
 **EGU 2025**, **Taiwan Geosciences Assembly 2025**, and **TEC24** —
-full list on the [CV page](https://gauss963.github.io/Gauss963/CV.html).
+full list on the [CV page](https://gauss.earth/CV.html).
 
 ## Projects
 
@@ -62,7 +62,7 @@ full list on the [CV page](https://gauss963.github.io/Gauss963/CV.html).
 <!-- ## About this repository
 
 This repository is both my GitHub profile repository and the source of my personal site,
-published with GitHub Pages at **<https://gauss963.github.io/Gauss963/>**.
+published with GitHub Pages at **<https://gauss.earth/>** and deployed by GitHub Actions on every push to `main`.
 
 | Page | File | Contents |
 |------|------|----------|
@@ -93,6 +93,6 @@ published with GitHub Pages at **<https://gauss963.github.io/Gauss963/>**.
 
 - 📧 [R14521220@ntu.edu.tw](mailto:R14521220@ntu.edu.tw)
 - 🏛️ National Taiwan University, Da'an District, Taipei City
-- 🌐 <https://gauss963.github.io/Gauss963/>
+- 🌐 <https://gauss.earth/>
 
 <sub>© 2026 Gauss Chang.</sub>
