@@ -1,0 +1,339 @@
+/*
+ * Scrapbook template: playful year-in-review / life posts.
+ * Body class: article-page no-cover template-scrapbook
+ * Uses the site's navy accent and greys; photos sit in .snaps grids
+ * (.solo, .duo, .trio) styled as tilted polaroids.
+ */
+
+body.article-page.template-scrapbook {
+  --paper: #fffdf8;
+  --zh: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+}
+
+/* ---------- hero extras ---------- */
+
+body.article-page.template-scrapbook .lang-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+body.article-page.template-scrapbook .lang-switch a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: 1.5px solid var(--text);
+  border-radius: 999px;
+  color: var(--text);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+body.article-page.template-scrapbook .lang-switch a:hover,
+body.article-page.template-scrapbook .lang-switch a:focus-visible {
+  background: var(--text);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* ---------- month chips ---------- */
+
+body.article-page.template-scrapbook .month-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 2.4rem;
+  padding: 0;
+  list-style: none;
+}
+
+body.article-page.template-scrapbook .month-nav li {
+  margin: 0;
+}
+
+body.article-page.template-scrapbook .month-nav a {
+  display: inline-block;
+  min-width: 3.2em;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--text);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+body.article-page.template-scrapbook .month-nav a:hover,
+body.article-page.template-scrapbook .month-nav a:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+  transform: rotate(-3deg);
+}
+
+body.article-page.template-scrapbook .month-nav a.is-soon {
+  border-style: dashed;
+  color: var(--muted);
+}
+
+/* ---------- language part headers ---------- */
+
+body.article-page.template-scrapbook .part-title {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin: 0 0 1.4rem;
+  scroll-margin-top: 24px;
+}
+
+body.article-page.template-scrapbook .part-title h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+body.article-page.template-scrapbook .part-title span {
+  color: var(--muted);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+body.article-page.template-scrapbook .part-divider {
+  margin: 4.5rem 0 3rem;
+  border: 0;
+  border-top: 2px dashed var(--line-strong);
+}
+
+/* ---------- month sections ---------- */
+
+body.article-page.template-scrapbook .month {
+  position: relative;
+  margin: 0 0 3.6rem;
+  scroll-margin-top: 24px;
+}
+
+body.article-page.template-scrapbook .month-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 16px;
+  margin: 0 0 1.1rem;
+}
+
+body.article-page.template-scrapbook .month-num {
+  color: var(--accent);
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(3rem, 7vw, 4.6rem);
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+}
+
+body.article-page.template-scrapbook .month-head h3 {
+  margin: 0;
+  color: var(--text);
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+body.article-page.template-scrapbook .sticker {
+  display: inline-block;
+  padding: 5px 11px;
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  background: #f6f5f2;
+  color: var(--text);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transform: rotate(-2deg);
+  box-shadow: 0 2px 0 var(--line);
+}
+
+
+body.article-page.template-scrapbook .month > p {
+  color: #333333;
+  font-size: 1.04rem;
+}
+
+body.article-page.template-scrapbook .month > p.pull {
+  margin: 1.6rem 0;
+  padding: 0.2rem 0 0.2rem 1.1rem;
+  border-left: 3px solid var(--accent);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.35rem, 2.6vw, 1.7rem);
+  font-style: italic;
+  line-height: 1.35;
+}
+
+/* ---------- polaroid photo groups ---------- */
+
+body.article-page.template-scrapbook .snaps {
+  display: grid;
+  align-items: center;
+  gap: clamp(10px, 2.4vw, 22px);
+  max-width: 880px;
+  margin: 2rem auto 2.4rem;
+  padding: 0;
+}
+
+body.article-page.template-scrapbook .snaps.solo {
+  max-width: 640px;
+}
+
+body.article-page.template-scrapbook .snaps.solo.portrait {
+  max-width: 400px;
+}
+
+body.article-page.template-scrapbook .snaps.trio {
+  max-width: 960px;
+}
+
+body.article-page.template-scrapbook .snaps.duo {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+body.article-page.template-scrapbook .snaps.trio {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+body.article-page.template-scrapbook .snap {
+  --tilt: -1.6deg;
+  display: block;
+  margin: 0;
+  padding: clamp(6px, 1.2vw, 10px) clamp(6px, 1.2vw, 10px) clamp(18px, 3.4vw, 30px);
+  background: #ffffff;
+  border: 1px solid #ece7dc;
+  border-radius: 4px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+  transform: rotate(var(--tilt));
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+body.article-page.template-scrapbook .snap:nth-child(2n) {
+  --tilt: 1.4deg;
+}
+
+body.article-page.template-scrapbook .snap:nth-child(3n) {
+  --tilt: -0.8deg;
+}
+
+body.article-page.template-scrapbook .snap:hover,
+body.article-page.template-scrapbook .snap:focus-visible {
+  z-index: 1;
+  transform: rotate(0deg) scale(1.03);
+  box-shadow: 0 18px 36px rgba(15, 23, 42, 0.2);
+  text-decoration: none;
+}
+
+body.article-page.template-scrapbook .snap img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #f1efe9;
+}
+
+body.article-page.template-scrapbook .snaps figcaption {
+  grid-column: 1 / -1;
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* ---------- tape on solo photos ---------- */
+
+body.article-page.template-scrapbook .snaps.solo .snap {
+  position: relative;
+}
+
+body.article-page.template-scrapbook .snaps.solo .snap::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  width: 92px;
+  height: 24px;
+  background: rgba(214, 206, 188, 0.75);
+  transform: translateX(-50%) rotate(-3deg);
+}
+
+/* ---------- 中文 part ---------- */
+
+body.article-page.template-scrapbook .zh {
+  font-family: var(--zh);
+}
+
+body.article-page.template-scrapbook .zh .snaps figcaption,
+body.article-page.template-scrapbook .zh .month > p.pull,
+body.article-page.template-scrapbook .zh .month > p.tbc,
+body.article-page.template-scrapbook .zh .part-title span {
+  font-family: var(--zh);
+  font-style: normal;
+}
+
+body.article-page.template-scrapbook .zh .month > p {
+  font-size: 1.06rem;
+  line-height: 2;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- to be continued ---------- */
+
+body.article-page.template-scrapbook .month > p.tbc {
+  padding: 1.2rem 1.4rem;
+  border: 1.5px dashed var(--line-strong);
+  border-radius: 14px;
+  color: var(--muted);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+body.article-page.template-scrapbook .back-top {
+  display: inline-block;
+  margin-top: 1rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+/* ---------- small screens ---------- */
+
+@media (max-width: 560px) {
+  body.article-page.template-scrapbook .snaps.trio {
+    gap: 8px;
+  }
+
+  body.article-page.template-scrapbook .snaps.trio .snap {
+    padding: 4px 4px 12px;
+  }
+
+  body.article-page.template-scrapbook .snaps figcaption {
+    font-size: 0.9rem;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.article-page.template-scrapbook * {
+    transition: none !important;
+  }
+}

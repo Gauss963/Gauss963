@@ -125,3 +125,19 @@ Current examples:
 <link rel="stylesheet" href="article-base.css" />
 <link rel="stylesheet" href="article-template-links.css" />
 ```
+
+### 5. `article-template-scrapbook.css`
+
+Use for playful life posts such as the yearly reflection: month sections with
+big navy month numbers, label tags, tilted polaroid photo groups
+(`.snaps.solo`, `.snaps.duo`, `.snaps.trio`), pull quotes, and a Chinese
+section that repeats the same photo groups.
+
+Load it after `article.css`.
+
+```html
+<body class="article-page no-cover template-scrapbook">
+```
+
+Current example:
+- `Article-25.html`
